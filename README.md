@@ -1,8 +1,8 @@
 # Aarish Sharma
 
-First-year Computer Engineering student at the University of Waterloo, seeking a Spring 2027 software co-op (May to August). I build full-stack apps and software around AI models.
+First-year Computer Engineering student at the University of Waterloo, seeking a Summer 2027 software co-op (May to August). I build full-stack apps and software around AI models.
 
-![Python](https://img.shields.io/badge/Python-B8461A?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-21262D?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-21262D?style=flat-square&logo=cplusplus&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-21262D?style=flat-square&logo=springboot&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-21262D?style=flat-square&logo=react&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-21262D?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-21262D?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-21262D?style=flat-square&logo=cplusplus&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-21262D?style=flat-square&logo=springboot&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-21262D?style=flat-square&logo=react&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-21262D?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=white)
 
 ## Projects
 
